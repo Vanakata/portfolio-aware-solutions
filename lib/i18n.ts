@@ -16,8 +16,21 @@ export type Dict = {
   };
   hero: { eyebrow: string; script: string; title: string; subtitle: string };
   about: { label: string; heading: string; body: string; points: string[] };
-  work: { label: string; heading: string };
+  work: { label: string; heading: string; testers: string };
   footer: { motto: string; github: string; email: string };
+  domashko: {
+    eyebrow: string;
+    title: string;
+    intro: string;
+    androidHeading: string;
+    androidBody: string;
+    apkButton: string;
+    apkSoon: string;
+    iphoneHeading: string;
+    /** `**bold**` marks bold text; `{url}` is replaced by the web app link. */
+    iphoneSteps: string[];
+    browserPrefix: string;
+  };
   status: { "In development": string; "Personal tool": string };
 };
 
@@ -51,8 +64,31 @@ export const dictionaries: Record<Locale, Dict> = {
         "Future-facing, innovation-first",
       ],
     },
-    work: { label: "Selected work", heading: "Things we've built" },
+    work: {
+      label: "Selected work",
+      heading: "Things we've built",
+      testers: "Install (testers)",
+    },
     footer: { motto: "Building with purpose", github: "GitHub", email: "Email" },
+    domashko: {
+      eyebrow: "For testers",
+      title: "Domashko",
+      intro:
+        "Domashko is an app for what you have at home and where it is: scan a barcode, put the item in its place, and you can always find it.",
+      androidHeading: "Android",
+      androidBody:
+        "Download the file and open it. If the phone asks whether to allow installing from this source, confirm.",
+      apkButton: "Download for Android (APK)",
+      apkSoon: "Download for Android — coming soon",
+      iphoneHeading: "iPhone",
+      iphoneSteps: [
+        "Open {url} in **Safari**.",
+        "Tap **Share** (the square with an arrow pointing up).",
+        "Scroll down and choose **Add to Home Screen**.",
+        "Tap **Add** — Domashko appears as an icon and opens from there.",
+      ],
+      browserPrefix: "Or open it directly in the browser:",
+    },
     status: {
       "In development": "In development",
       "Personal tool": "Personal tool",
@@ -87,8 +123,31 @@ export const dictionaries: Record<Locale, Dict> = {
         "С поглед към бъдещето и иновациите",
       ],
     },
-    work: { label: "Избрани проекти", heading: "Неща, които изградихме" },
+    work: {
+      label: "Избрани проекти",
+      heading: "Неща, които изградихме",
+      testers: "Инсталирай (тестери)",
+    },
     footer: { motto: "Градим със смисъл", github: "GitHub", email: "Имейл" },
+    domashko: {
+      eyebrow: "За тестери",
+      title: "Домашко",
+      intro:
+        "Домашко е приложение за това, което имаш вкъщи и къде се намира: сканираш баркод, слагаш нещото на мястото му и винаги можеш да го намериш.",
+      androidHeading: "Android",
+      androidBody:
+        "Свали файла и го отвори. Ако телефонът попита дали разрешаваш инсталиране от този източник — потвърди.",
+      apkButton: "Свали за Android (APK)",
+      apkSoon: "Свали за Android — скоро",
+      iphoneHeading: "iPhone",
+      iphoneSteps: [
+        "Отвори {url} в **Safari**.",
+        "Натисни бутона **„Сподели“** (квадратчето със стрелка нагоре).",
+        "Превърти надолу и избери **„Добави към началния екран“**.",
+        "Натисни **„Добави“** — Домашко се появява като икона и се отваря оттам.",
+      ],
+      browserPrefix: "Или го отвори направо в браузъра:",
+    },
     status: {
       "In development": "В разработка",
       "Personal tool": "Личен инструмент",
