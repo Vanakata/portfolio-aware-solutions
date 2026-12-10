@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import type { Project } from "@/lib/projects";
 import { useLanguage } from "./LanguageProvider";
@@ -86,7 +87,7 @@ export function ProjectCard({ project, i }: { project: Project; i: number }) {
         ))}
       </div>
 
-      <div className="mt-6 flex gap-3 border-t border-ink/10 pt-4">
+      <div className="mt-6 flex flex-wrap gap-x-3 gap-y-2 border-t border-ink/10 pt-4">
         {project.links.repo && (
           <a
             href={project.links.repo}
@@ -106,6 +107,14 @@ export function ProjectCard({ project, i }: { project: Project; i: number }) {
           >
             Live <ArrowIcon />
           </a>
+        )}
+        {project.links.testers && (
+          <Link
+            href={project.links.testers}
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink-soft transition-opacity hover:opacity-70"
+          >
+            {t.work.testers} <ArrowIcon />
+          </Link>
         )}
       </div>
     </motion.article>

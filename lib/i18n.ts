@@ -16,7 +16,7 @@ export type Dict = {
   };
   hero: { eyebrow: string; script: string; title: string; subtitle: string };
   about: { label: string; heading: string; body: string; points: string[] };
-  work: { label: string; heading: string };
+  work: { label: string; heading: string; testers: string };
   footer: { motto: string; github: string; email: string };
   status: { "In development": string; "Personal tool": string };
 };
@@ -51,7 +51,11 @@ export const dictionaries: Record<Locale, Dict> = {
         "Future-facing, innovation-first",
       ],
     },
-    work: { label: "Selected work", heading: "Things we've built" },
+    work: {
+      label: "Selected work",
+      heading: "Things we've built",
+      testers: "Install (testers)",
+    },
     footer: { motto: "Building with purpose", github: "GitHub", email: "Email" },
     status: {
       "In development": "In development",
@@ -87,7 +91,11 @@ export const dictionaries: Record<Locale, Dict> = {
         "С поглед към бъдещето и иновациите",
       ],
     },
-    work: { label: "Избрани проекти", heading: "Неща, които изградихме" },
+    work: {
+      label: "Избрани проекти",
+      heading: "Неща, които изградихме",
+      testers: "Инсталирай (тестери)",
+    },
     footer: { motto: "Градим със смисъл", github: "GitHub", email: "Имейл" },
     status: {
       "In development": "В разработка",

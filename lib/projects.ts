@@ -16,6 +16,8 @@ export type Project = {
   links: {
     repo?: string;
     live?: string;
+    /** Internal path to a tester install page, e.g. "/domashko". */
+    testers?: string;
   };
   /** Key into the dictionary's `status` map. */
   status: "In development" | "Personal tool";
@@ -55,6 +57,7 @@ export const projects: Project[] = [
     links: {
       repo: "https://github.com/Vanakata/MyStash",
       live: "https://domashko.awaresolutions.eu",
+      testers: "/domashko",
     },
     status: "In development",
   },
