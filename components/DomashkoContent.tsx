@@ -46,7 +46,7 @@ export function DomashkoContent() {
       lang={locale}
       className="relative z-10 mx-auto max-w-4xl px-6 py-12 sm:py-16"
     >
-      <p className="text-[0.7rem] font-bold uppercase tracking-[0.25em] text-amber-deep">
+      <p className="text-xs font-bold uppercase tracking-[0.25em] text-amber-deep">
         {d.eyebrow}
       </p>
       <h1 className="mt-3 font-display font-bold text-5xl tracking-tight text-ink sm:text-6xl">
@@ -74,8 +74,7 @@ export function DomashkoContent() {
               </a>
             ) : (
               <span
-                aria-disabled="true"
-                className={`${base} cursor-not-allowed bg-paper-deep text-ink-faint`}
+                className={`${base} cursor-not-allowed bg-paper-deep text-ink-soft`}
               >
                 {d.apkSoon}
               </span>

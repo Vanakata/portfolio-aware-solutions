@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useLanguage } from "./LanguageProvider";
 import { LanguageToggle } from "./LanguageToggle";
 
@@ -20,7 +21,7 @@ export function SiteHeader() {
     <header className="relative z-10 mx-auto max-w-6xl px-6 pt-8">
       <div className="flex items-center justify-between gap-4">
         {/* Brand / logo */}
-        <a href="/" className="flex items-center gap-3">
+        <Link href="/" className="flex items-center gap-3">
           <BrandBadge />
           <span className="leading-tight">
             <span className="block font-display font-bold text-xl tracking-tight text-ink sm:text-2xl">
@@ -31,7 +32,7 @@ export function SiteHeader() {
               {t.brand.tagline}
             </span>
           </span>
-        </a>
+        </Link>
         <LanguageToggle />
       </div>
 
